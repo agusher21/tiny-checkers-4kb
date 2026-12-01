@@ -6,6 +6,8 @@
 
 An 8x8 English draughts engine in one 4 KB Python file: four bitboards and a table-driven move generator with compulsory captures and crowning, principal-variation alpha-beta to a fixed node budget, a transposition table carried across moves, killer and history ordering, and an evaluation of material, advancement, the centre, the back row and the 40-ply draw.
 
+Searches to a fixed 34,000-node budget a move (never a clock), so a replayed trial plays the same moves.
+
 ## Run it
 
 ```sh
